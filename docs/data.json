@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-15",
- "generated_utc": "2026-12-15 15:36 UTC",
+ "generated_utc": "2026-12-16 09:35 UTC",
  "regime": {
   "symbol": "SPY",
   "ok": false,
-  "slope_pct": 0.2
+  "slope_pct": 0.3
  },
  "coverage": {
   "evaluated": 500,
@@ -17,143 +17,243 @@
   "incomplete": false
  },
  "counts": {
-  "candidates": 1,
-  "soft": 12,
-  "watch": 186,
-  "fail": 301
+  "candidates": 3,
+  "soft": 20,
+  "watch": 180,
+  "fail": 297
  },
  "candidates": [
   {
+   "symbol": "ABBV",
+   "price": 286.58,
+   "days_since_cross": 4,
+   "rvol": 1.03,
+   "avg_volume": 5759520,
+   "avg_volume_fmt": "5.8M",
+   "extension_pct": -1.0,
+   "watch_for": null
+  },
+  {
    "symbol": "BR",
-   "price": 191.27,
-   "days_since_cross": 5,
-   "rvol": 1.39,
-   "avg_volume": 1516858,
-   "avg_volume_fmt": "1.5M",
-   "extension_pct": 1.8,
+   "price": 193.83,
+   "days_since_cross": 4,
+   "rvol": 1.66,
+   "avg_volume": 1830000,
+   "avg_volume_fmt": "1.8M",
+   "extension_pct": 3.3,
+   "watch_for": null
+  },
+  {
+   "symbol": "HAS",
+   "price": 117.73,
+   "days_since_cross": 4,
+   "rvol": 1.2,
+   "avg_volume": 2899300,
+   "avg_volume_fmt": "2.9M",
+   "extension_pct": 2.2,
    "watch_for": null
   }
  ],
  "soft_candidates": [
   {
    "symbol": "INCY",
-   "price": 119.76,
-   "days_since_cross": 1,
-   "rvol": 0.88,
-   "avg_volume": 1466019,
-   "avg_volume_fmt": "1.5M",
-   "extension_pct": 0.6,
-   "unchecked": "volume below normal (0.88\u00d7)"
-  },
-  {
-   "symbol": "CTAS",
-   "price": 218.75,
-   "days_since_cross": 2,
-   "rvol": 0.82,
-   "avg_volume": 1613002,
-   "avg_volume_fmt": "1.6M",
-   "extension_pct": -1.4,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.82\u00d7)"
-  },
-  {
-   "symbol": "HSIC",
-   "price": 84.23,
-   "days_since_cross": 2,
-   "rvol": 0.73,
-   "avg_volume": 1116353,
-   "avg_volume_fmt": "1.1M",
-   "extension_pct": -1.5,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.73\u00d7)"
-  },
-  {
-   "symbol": "ABBV",
-   "price": 283.98,
-   "days_since_cross": 5,
-   "rvol": 0.88,
-   "avg_volume": 4814694,
-   "avg_volume_fmt": "4.8M",
-   "extension_pct": -1.8,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.88\u00d7)"
-  },
-  {
-   "symbol": "AMZN",
-   "price": 255.11,
-   "days_since_cross": 5,
-   "rvol": 0.67,
-   "avg_volume": 29328726,
-   "avg_volume_fmt": "29.3M",
-   "extension_pct": -0.3,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.67\u00d7)"
-  },
-  {
-   "symbol": "CCI",
-   "price": 85.58,
-   "days_since_cross": 5,
-   "rvol": 0.46,
-   "avg_volume": 2035503,
-   "avg_volume_fmt": "2.0M",
-   "extension_pct": 0.5,
-   "unchecked": "volume below normal (0.46\u00d7)"
-  },
-  {
-   "symbol": "HAS",
-   "price": 117.96,
-   "days_since_cross": 5,
+   "price": 123.46,
+   "days_since_cross": 0,
    "rvol": 0.98,
-   "avg_volume": 2324039,
-   "avg_volume_fmt": "2.3M",
-   "extension_pct": 2.1,
+   "avg_volume": 1655960,
+   "avg_volume_fmt": "1.7M",
+   "extension_pct": 3.8,
    "unchecked": "volume below normal (0.98\u00d7)"
   },
   {
-   "symbol": "IQV",
-   "price": 256.36,
-   "days_since_cross": 5,
-   "rvol": 0.73,
-   "avg_volume": 984676,
-   "avg_volume_fmt": "985K",
+   "symbol": "CTAS",
+   "price": 220.56,
+   "days_since_cross": 1,
+   "rvol": 0.93,
+   "avg_volume": 1848400,
+   "avg_volume_fmt": "1.8M",
+   "extension_pct": -0.7,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.93\u00d7)"
+  },
+  {
+   "symbol": "HSIC",
+   "price": 85.41,
+   "days_since_cross": 1,
+   "rvol": 0.87,
+   "avg_volume": 1360000,
+   "avg_volume_fmt": "1.4M",
+   "extension_pct": -0.3,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.87\u00d7)"
+  },
+  {
+   "symbol": "AMZN",
+   "price": 253.28,
+   "days_since_cross": 4,
+   "rvol": 0.77,
+   "avg_volume": 33958780,
+   "avg_volume_fmt": "34.0M",
    "extension_pct": -1.1,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.73\u00d7)"
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.77\u00d7)"
+  },
+  {
+   "symbol": "CCI",
+   "price": 85.64,
+   "days_since_cross": 4,
+   "rvol": 0.55,
+   "avg_volume": 2486380,
+   "avg_volume_fmt": "2.5M",
+   "extension_pct": 0.6,
+   "unchecked": "volume below normal (0.55\u00d7)"
+  },
+  {
+   "symbol": "IQV",
+   "price": 256.59,
+   "days_since_cross": 4,
+   "rvol": 0.85,
+   "avg_volume": 1177140,
+   "avg_volume_fmt": "1.2M",
+   "extension_pct": -1.1,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.85\u00d7)"
   },
   {
    "symbol": "MRK",
-   "price": 135.61,
-   "days_since_cross": 5,
-   "rvol": 0.73,
-   "avg_volume": 7395797,
-   "avg_volume_fmt": "7.4M",
-   "extension_pct": -3.9,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.73\u00d7)"
+   "price": 138.99,
+   "days_since_cross": 4,
+   "rvol": 0.91,
+   "avg_volume": 9361800,
+   "avg_volume_fmt": "9.4M",
+   "extension_pct": -1.9,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.91\u00d7)"
   },
   {
    "symbol": "PFE",
-   "price": 26.73,
-   "days_since_cross": 5,
-   "rvol": 0.95,
-   "avg_volume": 30848565,
-   "avg_volume_fmt": "30.8M",
-   "extension_pct": -5.5,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.95\u00d7)"
+   "price": 27.96,
+   "days_since_cross": 4,
+   "rvol": 0.94,
+   "avg_volume": 30674200,
+   "avg_volume_fmt": "30.7M",
+   "extension_pct": -1.7,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.94\u00d7)"
   },
   {
    "symbol": "SOLV",
-   "price": 86.13,
-   "days_since_cross": 5,
-   "rvol": 0.64,
-   "avg_volume": 707810,
-   "avg_volume_fmt": "708K",
-   "extension_pct": -0.0,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.64\u00d7)"
+   "price": 85.27,
+   "days_since_cross": 4,
+   "rvol": 0.82,
+   "avg_volume": 921520,
+   "avg_volume_fmt": "922K",
+   "extension_pct": -1.0,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.82\u00d7)"
   },
   {
    "symbol": "AMT",
-   "price": 190.88,
+   "price": 189.51,
+   "days_since_cross": 5,
+   "rvol": 0.85,
+   "avg_volume": 2544480,
+   "avg_volume_fmt": "2.5M",
+   "extension_pct": 1.6,
+   "unchecked": "volume below normal (0.85\u00d7)"
+  },
+  {
+   "symbol": "MCO",
+   "price": 468.08,
+   "days_since_cross": 5,
+   "rvol": 0.89,
+   "avg_volume": 745640,
+   "avg_volume_fmt": "746K",
+   "extension_pct": -3.7,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.89\u00d7)"
+  },
+  {
+   "symbol": "ACN",
+   "price": 233.94,
    "days_since_cross": 6,
    "rvol": 0.77,
-   "avg_volume": 2252181,
-   "avg_volume_fmt": "2.3M",
-   "extension_pct": 2.1,
+   "avg_volume": 4295860,
+   "avg_volume_fmt": "4.3M",
+   "extension_pct": -2.8,
    "unchecked": "volume below normal (0.77\u00d7)"
+  },
+  {
+   "symbol": "BF-B",
+   "price": 28.57,
+   "days_since_cross": 6,
+   "rvol": 0.8,
+   "avg_volume": 2121420,
+   "avg_volume_fmt": "2.1M",
+   "extension_pct": -2.1,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.80\u00d7)"
+  },
+  {
+   "symbol": "DE",
+   "price": 626.12,
+   "days_since_cross": 6,
+   "rvol": 0.77,
+   "avg_volume": 929220,
+   "avg_volume_fmt": "929K",
+   "extension_pct": -3.4,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.77\u00d7)"
+  },
+  {
+   "symbol": "DHR",
+   "price": 223.59,
+   "days_since_cross": 6,
+   "rvol": 0.87,
+   "avg_volume": 3221920,
+   "avg_volume_fmt": "3.2M",
+   "extension_pct": -1.9,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.87\u00d7)"
+  },
+  {
+   "symbol": "GPC",
+   "price": 118.18,
+   "days_since_cross": 6,
+   "rvol": 1.52,
+   "avg_volume": 1610060,
+   "avg_volume_fmt": "1.6M",
+   "extension_pct": -3.5,
+   "unchecked": "trend stack not aligned (8 > 21 > 50)"
+  },
+  {
+   "symbol": "IFF",
+   "price": 81.07,
+   "days_since_cross": 6,
+   "rvol": 0.91,
+   "avg_volume": 2101780,
+   "avg_volume_fmt": "2.1M",
+   "extension_pct": -2.8,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.91\u00d7)"
+  },
+  {
+   "symbol": "J",
+   "price": 147.7,
+   "days_since_cross": 6,
+   "rvol": 0.74,
+   "avg_volume": 669320,
+   "avg_volume_fmt": "669K",
+   "extension_pct": -2.3,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.74\u00d7)"
+  },
+  {
+   "symbol": "PKG",
+   "price": 238.82,
+   "days_since_cross": 6,
+   "rvol": 1.12,
+   "avg_volume": 807640,
+   "avg_volume_fmt": "808K",
+   "extension_pct": -2.3,
+   "unchecked": "trend stack not aligned (8 > 21 > 50)"
+  },
+  {
+   "symbol": "VRTX",
+   "price": 529.5,
+   "days_since_cross": 6,
+   "rvol": 0.64,
+   "avg_volume": 919320,
+   "avg_volume_fmt": "919K",
+   "extension_pct": -1.0,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.64\u00d7)"
   }
  ]
 }
