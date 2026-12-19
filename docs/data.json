@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-17",
- "generated_utc": "2026-12-18 00:55 UTC",
+ "as_of": "2026-12-18",
+ "generated_utc": "2026-12-19 00:50 UTC",
  "regime": {
   "symbol": "SPY",
   "ok": false,
@@ -17,163 +17,223 @@
   "incomplete": false
  },
  "counts": {
-  "candidates": 4,
-  "soft": 11,
+  "candidates": 14,
+  "soft": 7,
   "watch": 194,
-  "fail": 291
+  "fail": 285
  },
  "candidates": [
   {
-   "symbol": "CPAY",
-   "price": 462.51,
+   "symbol": "ADP",
+   "price": 311.02,
    "days_since_cross": 0,
-   "rvol": 1.71,
-   "avg_volume": 925068,
-   "avg_volume_fmt": "925K",
-   "extension_pct": 3.1,
+   "rvol": 1.31,
+   "avg_volume": 2979416,
+   "avg_volume_fmt": "3.0M",
+   "extension_pct": 0.6,
    "watch_for": null
+  },
+  {
+   "symbol": "AMZN",
+   "price": 264.38,
+   "days_since_cross": 0,
+   "rvol": 1.15,
+   "avg_volume": 52523137,
+   "avg_volume_fmt": "52.5M",
+   "extension_pct": 3.2,
+   "watch_for": null
+  },
+  {
+   "symbol": "CTAS",
+   "price": 224.49,
+   "days_since_cross": 0,
+   "rvol": 1.46,
+   "avg_volume": 3140415,
+   "avg_volume_fmt": "3.1M",
+   "extension_pct": 1.2,
+   "watch_for": null
+  },
+  {
+   "symbol": "DD",
+   "price": 154.17,
+   "days_since_cross": 0,
+   "rvol": 1.23,
+   "avg_volume": 1529283,
+   "avg_volume_fmt": "1.5M",
+   "extension_pct": 1.0,
+   "watch_for": null
+  },
+  {
+   "symbol": "DRI",
+   "price": 245.37,
+   "days_since_cross": 0,
+   "rvol": 1.67,
+   "avg_volume": 1765516,
+   "avg_volume_fmt": "1.8M",
+   "extension_pct": 4.6,
+   "watch_for": null
+  },
+  {
+   "symbol": "CPAY",
+   "price": 471.49,
+   "days_since_cross": 1,
+   "rvol": 1.88,
+   "avg_volume": 1045515,
+   "avg_volume_fmt": "1.0M",
+   "extension_pct": 4.6,
+   "watch_for": null
+  },
+  {
+   "symbol": "CRWD",
+   "price": 255.14,
+   "days_since_cross": 1,
+   "rvol": 1.07,
+   "avg_volume": 11998156,
+   "avg_volume_fmt": "12.0M",
+   "extension_pct": 6.8,
+   "watch_for": "already +6.8% above its 21-day average \u2014 don\u2019t chase; wait for a calmer entry"
   },
   {
    "symbol": "DHR",
-   "price": 234.16,
-   "days_since_cross": 0,
-   "rvol": 1.06,
-   "avg_volume": 3955510,
-   "avg_volume_fmt": "4.0M",
-   "extension_pct": 2.5,
+   "price": 233.17,
+   "days_since_cross": 1,
+   "rvol": 1.16,
+   "avg_volume": 4361111,
+   "avg_volume_fmt": "4.4M",
+   "extension_pct": 1.9,
    "watch_for": null
   },
   {
-   "symbol": "NXPI",
-   "price": 272.76,
-   "days_since_cross": 0,
-   "rvol": 1.14,
-   "avg_volume": 5851948,
-   "avg_volume_fmt": "5.9M",
-   "extension_pct": 6.9,
-   "watch_for": "already +6.9% above its 21-day average \u2014 don\u2019t chase; wait for a calmer entry"
+   "symbol": "MRNA",
+   "price": 240.76,
+   "days_since_cross": 1,
+   "rvol": 1.19,
+   "avg_volume": 15596342,
+   "avg_volume_fmt": "15.6M",
+   "extension_pct": 2.7,
+   "watch_for": null
+  },
+  {
+   "symbol": "TMO",
+   "price": 712.39,
+   "days_since_cross": 1,
+   "rvol": 1.06,
+   "avg_volume": 2225825,
+   "avg_volume_fmt": "2.2M",
+   "extension_pct": 2.9,
+   "watch_for": null
+  },
+  {
+   "symbol": "A",
+   "price": 184.58,
+   "days_since_cross": 2,
+   "rvol": 1.01,
+   "avg_volume": 2015584,
+   "avg_volume_fmt": "2.0M",
+   "extension_pct": 2.6,
+   "watch_for": null
+  },
+  {
+   "symbol": "EQIX",
+   "price": 1054.31,
+   "days_since_cross": 2,
+   "rvol": 1.02,
+   "avg_volume": 690737,
+   "avg_volume_fmt": "691K",
+   "extension_pct": 4.0,
+   "watch_for": null
   },
   {
    "symbol": "HUM",
-   "price": 429.11,
-   "days_since_cross": 1,
-   "rvol": 1.0,
-   "avg_volume": 1693749,
+   "price": 431.75,
+   "days_since_cross": 2,
+   "rvol": 1.02,
+   "avg_volume": 1704897,
    "avg_volume_fmt": "1.7M",
-   "extension_pct": 2.2,
+   "extension_pct": 2.6,
+   "watch_for": null
+  },
+  {
+   "symbol": "IQV",
+   "price": 268.91,
+   "days_since_cross": 2,
+   "rvol": 1.02,
+   "avg_volume": 1434499,
+   "avg_volume_fmt": "1.4M",
+   "extension_pct": 2.9,
    "watch_for": null
   }
  ],
  "soft_candidates": [
   {
-   "symbol": "CRWD",
-   "price": 241.1,
-   "days_since_cross": 0,
-   "rvol": 0.82,
-   "avg_volume": 8949659,
-   "avg_volume_fmt": "8.9M",
-   "extension_pct": 1.6,
-   "unchecked": "volume below normal (0.82\u00d7)"
-  },
-  {
-   "symbol": "MRNA",
-   "price": 242.05,
-   "days_since_cross": 0,
-   "rvol": 0.98,
-   "avg_volume": 13176439,
-   "avg_volume_fmt": "13.2M",
-   "extension_pct": 3.5,
-   "unchecked": "volume below normal (0.98\u00d7)"
-  },
-  {
-   "symbol": "PWR",
-   "price": 652.51,
-   "days_since_cross": 0,
-   "rvol": 1.04,
-   "avg_volume": 1592042,
-   "avg_volume_fmt": "1.6M",
-   "extension_pct": 6.3,
-   "unchecked": "trend stack not aligned (8 > 21 > 50)"
-  },
-  {
-   "symbol": "TMO",
-   "price": 712.05,
+   "symbol": "RVTY",
+   "price": 158.05,
    "days_since_cross": 0,
    "rvol": 0.95,
-   "avg_volume": 1986835,
-   "avg_volume_fmt": "2.0M",
+   "avg_volume": 1394858,
+   "avg_volume_fmt": "1.4M",
    "extension_pct": 3.2,
    "unchecked": "volume below normal (0.95\u00d7)"
   },
   {
-   "symbol": "A",
-   "price": 185.19,
-   "days_since_cross": 1,
-   "rvol": 0.83,
-   "avg_volume": 1648384,
-   "avg_volume_fmt": "1.6M",
-   "extension_pct": 3.2,
-   "unchecked": "volume below normal (0.83\u00d7)"
-  },
-  {
-   "symbol": "EQIX",
-   "price": 1049.55,
-   "days_since_cross": 1,
-   "rvol": 0.84,
-   "avg_volume": 564705,
-   "avg_volume_fmt": "565K",
-   "extension_pct": 3.9,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.84\u00d7)"
-  },
-  {
-   "symbol": "IQV",
-   "price": 268.89,
-   "days_since_cross": 1,
-   "rvol": 0.98,
-   "avg_volume": 1364932,
+   "symbol": "SOLV",
+   "price": 88.56,
+   "days_since_cross": 0,
+   "rvol": 1.18,
+   "avg_volume": 1351677,
    "avg_volume_fmt": "1.4M",
-   "extension_pct": 3.1,
-   "unchecked": "volume below normal (0.98\u00d7)"
+   "extension_pct": 2.4,
+   "unchecked": "trend stack not aligned (8 > 21 > 50)"
+  },
+  {
+   "symbol": "NXPI",
+   "price": 273.59,
+   "days_since_cross": 1,
+   "rvol": 0.95,
+   "avg_volume": 4970356,
+   "avg_volume_fmt": "5.0M",
+   "extension_pct": 6.5,
+   "unchecked": "volume below normal (0.95\u00d7)"
+  },
+  {
+   "symbol": "PWR",
+   "price": 658.01,
+   "days_since_cross": 1,
+   "rvol": 1.04,
+   "avg_volume": 1607625,
+   "avg_volume_fmt": "1.6M",
+   "extension_pct": 6.5,
+   "unchecked": "trend stack not aligned (8 > 21 > 50)"
+  },
+  {
+   "symbol": "MU",
+   "price": 806.37,
+   "days_since_cross": 2,
+   "rvol": 1.42,
+   "avg_volume": 50021836,
+   "avg_volume_fmt": "50.0M",
+   "extension_pct": 7.3,
+   "unchecked": "trend stack not aligned (8 > 21 > 50)"
   },
   {
    "symbol": "INCY",
-   "price": 118.36,
-   "days_since_cross": 3,
-   "rvol": 1.12,
-   "avg_volume": 1889421,
-   "avg_volume_fmt": "1.9M",
-   "extension_pct": -0.2,
-   "unchecked": "trend stack not aligned (8 > 21 > 50)"
-  },
-  {
-   "symbol": "SNPS",
-   "price": 474.32,
-   "days_since_cross": 3,
-   "rvol": 1.15,
-   "avg_volume": 2397973,
-   "avg_volume_fmt": "2.4M",
-   "extension_pct": 7.7,
-   "unchecked": "trend stack not aligned (8 > 21 > 50)"
-  },
-  {
-   "symbol": "CTAS",
-   "price": 225.39,
+   "price": 117.35,
    "days_since_cross": 4,
-   "rvol": 1.16,
-   "avg_volume": 2386962,
-   "avg_volume_fmt": "2.4M",
-   "extension_pct": 1.7,
+   "rvol": 1.43,
+   "avg_volume": 2508215,
+   "avg_volume_fmt": "2.5M",
+   "extension_pct": -0.9,
    "unchecked": "trend stack not aligned (8 > 21 > 50)"
   },
   {
    "symbol": "HSIC",
-   "price": 84.25,
-   "days_since_cross": 4,
-   "rvol": 0.86,
-   "avg_volume": 1336728,
-   "avg_volume_fmt": "1.3M",
-   "extension_pct": -1.2,
-   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.86\u00d7)"
+   "price": 85.19,
+   "days_since_cross": 5,
+   "rvol": 0.94,
+   "avg_volume": 1453200,
+   "avg_volume_fmt": "1.5M",
+   "extension_pct": -0.1,
+   "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.94\u00d7)"
   }
  ]
 }
