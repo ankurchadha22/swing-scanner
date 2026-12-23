@@ -1,15 +1,16 @@
 {
  "as_of": "2026-12-21",
- "generated_utc": "2026-12-22 02:50 UTC",
+ "generated_utc": "2026-12-23 01:38 UTC",
  "regime": {
   "symbol": "SPY",
   "ok": false,
   "slope_pct": 0.2
  },
  "coverage": {
-  "evaluated": 500,
+  "evaluated": 499,
   "universe": 503,
   "skipped": [
+   "BA",
    "FDXF",
    "HONA",
    "VYLR"
@@ -20,16 +21,16 @@
   "candidates": 18,
   "soft": 12,
   "watch": 190,
-  "fail": 280
+  "fail": 279
  },
  "candidates": [
   {
    "symbol": "CME",
    "price": 313.81,
    "days_since_cross": 0,
-   "rvol": 1.24,
-   "avg_volume": 2532140,
-   "avg_volume_fmt": "2.5M",
+   "rvol": 1.26,
+   "avg_volume": 2577420,
+   "avg_volume_fmt": "2.6M",
    "extension_pct": 0.4,
    "watch_for": null
   },
@@ -48,8 +49,8 @@
    "price": 269.62,
    "days_since_cross": 1,
    "rvol": 1.16,
-   "avg_volume": 53166740,
-   "avg_volume_fmt": "53.2M",
+   "avg_volume": 53293300,
+   "avg_volume_fmt": "53.3M",
    "extension_pct": 4.7,
    "watch_for": null
   },
@@ -87,9 +88,9 @@
    "symbol": "SOLV",
    "price": 87.78,
    "days_since_cross": 1,
-   "rvol": 1.17,
-   "avg_volume": 1336500,
-   "avg_volume_fmt": "1.3M",
+   "rvol": 1.19,
+   "avg_volume": 1366480,
+   "avg_volume_fmt": "1.4M",
    "extension_pct": 1.4,
    "watch_for": null
   },
@@ -108,7 +109,7 @@
    "price": 256.12,
    "days_since_cross": 2,
    "rvol": 1.11,
-   "avg_volume": 12496340,
+   "avg_volume": 12499580,
    "avg_volume_fmt": "12.5M",
    "extension_pct": 6.5,
    "watch_for": "already +6.5% above its 21-day average \u2014 don\u2019t chase; wait for a calmer entry"
@@ -128,7 +129,7 @@
    "price": 245.66,
    "days_since_cross": 2,
    "rvol": 1.27,
-   "avg_volume": 16161880,
+   "avg_volume": 16164320,
    "avg_volume_fmt": "16.2M",
    "extension_pct": 4.3,
    "watch_for": null
@@ -198,7 +199,7 @@
    "price": 472.57,
    "days_since_cross": 5,
    "rvol": 1.12,
-   "avg_volume": 2325840,
+   "avg_volume": 2328200,
    "avg_volume_fmt": "2.3M",
    "extension_pct": 5.8,
    "watch_for": "already +5.8% above its 21-day average \u2014 don\u2019t chase; wait for a calmer entry"
@@ -219,11 +220,11 @@
    "symbol": "CRL",
    "price": 350.07,
    "days_since_cross": 0,
-   "rvol": 0.78,
-   "avg_volume": 811920,
-   "avg_volume_fmt": "812K",
+   "rvol": 0.81,
+   "avg_volume": 843880,
+   "avg_volume_fmt": "844K",
    "extension_pct": 3.3,
-   "unchecked": "volume below normal (0.78\u00d7)"
+   "unchecked": "volume below normal (0.81\u00d7)"
   },
   {
    "symbol": "HPE",
@@ -289,11 +290,11 @@
    "symbol": "NXPI",
    "price": 272.35,
    "days_since_cross": 2,
-   "rvol": 0.91,
-   "avg_volume": 4739940,
-   "avg_volume_fmt": "4.7M",
+   "rvol": 0.94,
+   "avg_volume": 4937980,
+   "avg_volume_fmt": "4.9M",
    "extension_pct": 5.4,
-   "unchecked": "volume below normal (0.91\u00d7)"
+   "unchecked": "volume below normal (0.94\u00d7)"
   },
   {
    "symbol": "INCY",
