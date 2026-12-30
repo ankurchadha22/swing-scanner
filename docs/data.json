@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-28",
- "generated_utc": "2026-12-29 03:56 UTC",
+ "generated_utc": "2026-12-30 02:05 UTC",
  "regime": {
   "symbol": "SPY",
   "ok": true,
@@ -639,7 +639,7 @@
    "price": 484.13,
    "days_since_cross": 5,
    "rvol": 0.52,
-   "avg_volume": 16901700,
+   "avg_volume": 16916500,
    "avg_volume_fmt": "16.9M",
    "extension_pct": 3.2,
    "unchecked": "trend stack not aligned (8 > 21 > 50); volume below normal (0.52\u00d7)"
@@ -649,7 +649,7 @@
    "price": 274.04,
    "days_since_cross": 5,
    "rvol": 0.62,
-   "avg_volume": 28054040,
+   "avg_volume": 28058980,
    "avg_volume_fmt": "28.1M",
    "extension_pct": 4.4,
    "unchecked": "volume below normal (0.62\u00d7)"
@@ -729,7 +729,7 @@
    "price": 259.28,
    "days_since_cross": 6,
    "rvol": 0.56,
-   "avg_volume": 6141420,
+   "avg_volume": 6144900,
    "avg_volume_fmt": "6.1M",
    "extension_pct": 5.4,
    "unchecked": "volume below normal (0.56\u00d7)"
@@ -769,7 +769,7 @@
    "price": 234.82,
    "days_since_cross": 6,
    "rvol": 0.61,
-   "avg_volume": 7327840,
+   "avg_volume": 7331420,
    "avg_volume_fmt": "7.3M",
    "extension_pct": -1.7,
    "unchecked": "volume below normal (0.61\u00d7)"
